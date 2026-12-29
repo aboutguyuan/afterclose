@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "path": "assets/National-BIl9tE4l.css",
+      "sha256": "d79bf705343d04c27ef16979de9ae9c653aa9e5e975b66d5d848098f7e02b62a",
+      "blob": "3a57d7f86003572f3473bdd2133a4ea1e4d6bb3b"
+    },
+    {
+      "path": "assets/National-CvXDViPq.js",
+      "sha256": "c40594396096a42cf08ff6f7dbbb9cb686bcab95012575235c35df3602a53ce9",
+      "blob": "32045bb127c6dfdfdf207c0a2731774d0c8c19ee"
+    },
+    {
+      "path": "assets/index-CzsFXJaI.js",
+      "sha256": "829798e564472163f175e074bd70822cd7a1d696503fb7c7b9d5e08104024315",
+      "blob": "0afeb66ccd124d21c2af7c259781897b87ea9312"
+    },
+    {
+      "path": "assets/index-k2aHsLkC.css",
+      "sha256": "36202d3474f609b98177f4d34645ea60806d4af25df3442536b9d44e2d424ee9",
+      "blob": "f71bc2e36b2d6869d89a80da84ce1fb31cc272a5"
+    },
+    {
+      "path": "index.html",
+      "sha256": "54d71e3cc85c3ffd5e39f63218e568d0415846014f52efaf7626e4037bba4155",
+      "blob": "a16711cc36dfcd536b75a565e0a6b458297fd3c7"
+    },
+    {
+      "path": "licenses/LICENSE-d3",
+      "sha256": "e1211892da0b0e0585b7aebe8f98c1274fba15bafe47fa1f4ee8a7a502c06304",
+      "blob": "721bd22ece6587a9408eda1b6a3949c425b5624a"
+    },
+    {
+      "path": "licenses/astryx-theme-neutral.txt",
+      "sha256": "a6855be541fc8f446acd1bc4f2f8efce1ace6dce71dba32fcd8da553ee54b473",
+      "blob": "72c89ba095197227858894e8e6ce5e9be9e25515"
+    },
+    {
+      "path": "licenses/third-party.txt",
+      "sha256": "840f28903bc9dfdbd985764cebbea6decec939e6844ae00117181f0f167df4d8",
+      "blob": "b0eee840e45d409877fbdd29cbda0df9c1d23a33"
+    },
+    {
+      "path": "mark.svg",
+      "sha256": "cba6405e29fe8c1021ae526bdfa68a7958f4fb9bb4b49d3cc378fef9591b6c76",
+      "blob": "0d5e46b052a512e9fb7f2a50e141cbd371a00a49"
+    },
+    {
+      "path": "picks/index.html",
+      "sha256": "f751d72dc61be5592ba59ea5da57754d23465e6ae4cae9b298044e2aa4d7c679",
+      "blob": "c43c3db466d1b81d19ba0e2d1715a6557bfee41a"
+    },
+    {
+      "path": "picks/mark.svg",
+      "sha256": "cba6405e29fe8c1021ae526bdfa68a7958f4fb9bb4b49d3cc378fef9591b6c76",
+      "blob": "0d5e46b052a512e9fb7f2a50e141cbd371a00a49"
+    },
+    {
+      "path": "picks/picks.js",
+      "sha256": "113ae6d92d94714ba54477898e88151018c7e38e8d859ece3d9150d475a9b09c",
+      "blob": "6922484e4119534bb4cc41ae83d57f62ca6dc5e1"
+    },
+    {
+      "path": "picks/style.css",
+      "sha256": "2b36ee9453838117486af56a626eef526eb26a806f80086f25bd7b0dcfeb5903",
+      "blob": "509da883f151a78615c002d6cf3e5131c87b3a64"
+    },
+    {
+      "path": "snapshots/600519.json",
+      "sha256": "44d2678cfc5a35e490d4f6c14fbcbb6cc26d9d1befc0b67b806a76a82853a3fd",
+      "blob": "1027cf7a708c6d28ef559a866752315315919a00"
+    },
+    {
+      "path": "snapshots/AAPL.json",
+      "sha256": "897ed57f388494c70dd93cede2f2788cd0c2fd598c9ec718704361f9ecd59790",
+      "blob": "6e936fc15124134fcee63191edcae1c0f84d827e"
+    },
+    {
+      "path": "snapshots/national.json",
+      "sha256": "556180f6de8f768cedd5dab3c7a181f8986e5d5cae62229bd087c0ca4a4dcac3",
+      "blob": "716ff46d590580acc1c480473910dd2feab3d4fb"
+    },
+    {
+      "path": "snapshots/report-600519.json",
+      "sha256": "73d3fa5785600b3b9f27db98a5e159be8dc28d73294d2ea14049df620d91b78e",
+      "blob": "43fedab65b9eff394c4fa8015bf15afb65839c72"
+    },
+    {
+      "path": "snapshots/report-AAPL.json",
+      "sha256": "bd6af02ee3134b724a38fab810e9bc37a23073be7e7788a6b5a76e0a1e0c9698",
+      "blob": "569a6d7afa97ffed9a06236bb05e287a3cf91ae9"
+    },
+    {
+      "path": "snapshots/workspace.json",
+      "sha256": "58e73c1a7a909791dbd01f1b7a7720c6b8a656dd45c44a20d417daa149ed9287",
+      "blob": "24d5e438bcfdc538ff5269d51a50b926100ad417"
+    }
+  ]
+}
