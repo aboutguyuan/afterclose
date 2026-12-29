@@ -2,19 +2,29 @@
   "format": 1,
   "files": [
     {
-      "path": "assets/National-BOaybbqw.css",
-      "sha256": "576b0ff127881daf979b5e48a3db4317ae9f3af0690e385ad9f3f2ebe4dff883",
-      "blob": "8e718e59ec7813c1c7a676da378abb96748c4286"
+      "path": "assets/Charts-BRmZ4EPR.js",
+      "sha256": "60ce2614e55f8a5fce6ed1780e07267705025dabd4b871770537348b2c61f34c",
+      "blob": "94299bf3156243a35bfb16606af21497838b2b95"
     },
     {
-      "path": "assets/National-DL9FmuwL.js",
-      "sha256": "62390d6dba1d454189cdb5128c93e4811538e380202d9fdcc2f9ed372672c4ec",
-      "blob": "a6dde335661e203f0a0e612f54b8244f1ea691f2"
+      "path": "assets/Report-BKKw4fpI.js",
+      "sha256": "42a4982d8c29b13b868abf54e9c5bda60125dfe83aae46e0c65264d0a70ffcd8",
+      "blob": "16c2c7707547ad90e6fd5725156f62ef4637bbaa"
     },
     {
-      "path": "assets/index-W9098YyQ.js",
-      "sha256": "22616f689ba031e7fb0e51fdb4aec4eaa277783d5d2a292ca5a1a296eaf882ec",
-      "blob": "03baf94bbac19e882495b317dcc8d173befcf6ce"
+      "path": "assets/Tracker-DaSTj5Lx.css",
+      "sha256": "7935f424269ff6ed220f1a1fb4eebe09ff5f0565b050143ed575c036ed13e1e3",
+      "blob": "19fbd02edaa31a33ebca02f675e3e74fbeeaf2b0"
+    },
+    {
+      "path": "assets/Tracker-DtUnpWzj.js",
+      "sha256": "36645c0c4711377dcd5816e68b44d5242e414edffd1e8543e15c8315f7bd0604",
+      "blob": "af5afd4301eacaf18b0413f70ef86bc0897f1a36"
+    },
+    {
+      "path": "assets/index-CkQ8K3-N.js",
+      "sha256": "4cb6dc4b0e6f18c53ddbaf34d919b6211e72cd570ff472ad14c2ac56d1592e0f",
+      "blob": "0ff8ca9de448502264b49a6abb1c4e5f614403b9"
     },
     {
       "path": "assets/index-k2aHsLkC.css",
@@ -23,8 +33,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "51645f811778a778f4b641e87ac29457939e799caf3394911a66dd348b674533",
-      "blob": "6402c7467f9c8fb8600c9e836eacbb950b60eec3"
+      "sha256": "ee46f0cedfe431c8a0740c9337c1427b470b38ae3479f02142cc4988d89c9886",
+      "blob": "b2e1423e7f14e5defd63cad74f029912c5dbe512"
     },
     {
       "path": "licenses/LICENSE-d3",
@@ -35,6 +45,11 @@
       "path": "licenses/astryx-theme-neutral.txt",
       "sha256": "a6855be541fc8f446acd1bc4f2f8efce1ace6dce71dba32fcd8da553ee54b473",
       "blob": "72c89ba095197227858894e8e6ce5e9be9e25515"
+    },
+    {
+      "path": "licenses/etf-shares.txt",
+      "sha256": "c188608433b8cbecf42dab5f7da4bc99df4645bfba61117c8751f575bda7bb25",
+      "blob": "2571d028e1f49edb302be6715df86579986559f8"
     },
     {
       "path": "licenses/third-party.txt",
@@ -75,6 +90,11 @@
       "path": "snapshots/AAPL.json",
       "sha256": "897ed57f388494c70dd93cede2f2788cd0c2fd598c9ec718704361f9ecd59790",
       "blob": "6e936fc15124134fcee63191edcae1c0f84d827e"
+    },
+    {
+      "path": "snapshots/etf-daily.json",
+      "sha256": "a6193db9f2a3b018c94e5ca09e046f887ac182046edb21ca438f086d6462f66c",
+      "blob": "d5255f3663f796955a85ef794482a0bf80338528"
     },
     {
       "path": "snapshots/national.json",
