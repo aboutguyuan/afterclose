@@ -2,39 +2,59 @@
   "format": 1,
   "files": [
     {
-      "path": "assets/Broad-CXTZUNAK.js",
-      "sha256": "664dadc5563d91cd71b22d549b89dd56b96cd4643a1edad6cb60af0313080ed9",
-      "blob": "848b4c137d32e27c443102e9a3c69a37d69520af"
+      "path": "assets/Broad-Coh6vse-.css",
+      "sha256": "fa42d19bdfddcd167b9829410b63be86f2bf9a0ab44f1b3dfd2beb60adf8898b",
+      "blob": "2b031053cd66314fbfe72fb877e28b1daf50066d"
     },
     {
-      "path": "assets/Broad-Ckr6pUfQ.css",
-      "sha256": "6e4af0001863615e7e2ae49eb677477043ebcd1816d0f0a753332be863adbf85",
-      "blob": "232cbae35d0de68a8446b7e2cf88cbac88ea883b"
+      "path": "assets/Broad-PIPRZAP8.js",
+      "sha256": "6b4d38ab236effeac41187abc2bd712d4a277dd25498c84f1a698ce45c583921",
+      "blob": "0cb91d7b8983fde10ed46e3e9004fd1067d2b1d3"
     },
     {
-      "path": "assets/Charts-BBZh_JMa.js",
-      "sha256": "5ae04ab9f2b832f6388b5bf63ba8517b4a346ce77824a80f9ca0a4374137d6c6",
-      "blob": "8d4997fdb02d88a2dccf2140d0cb6c6268c8c9a3"
+      "path": "assets/BroadDaily-B1VdcBAW.css",
+      "sha256": "d344e7c21d15b486502749365e953e0e6cebd6e6fc47a6c1a7f798c23d891da0",
+      "blob": "d0c48e179bd8f3b07917000c7bcc624de3f49219"
     },
     {
-      "path": "assets/Report-DV1xpTtP.js",
-      "sha256": "5b67bced6ddeb0a4c6d1c4d2fdaf9bb849bc8481bd0d732730af3a5dc9d96710",
-      "blob": "beb6e0f68159248e6b27cd71094c7a467f6315dc"
+      "path": "assets/BroadDaily-Dl2131b7.js",
+      "sha256": "23800ac59c2efc0bf024cb1efec234af5e55d8bbd11dcc9380b5ed2ce276c3e4",
+      "blob": "c0ace50b0d49d2004396ab8b68033cc5dbb4fb2b"
     },
     {
-      "path": "assets/Tracker-C3kuPGNx.js",
-      "sha256": "4e45ff3ed41f95d9059a6c81fd99dbd4e2d06f04f9a94a4a9c0fe965d9f61e1d",
-      "blob": "61503d23ed863aeae09f0e499a0e581f83750175"
+      "path": "assets/Charts-Dx3fITFp.js",
+      "sha256": "cf9431b9302d93da1a3adf45f0c66dd8698c7023b789ed22d9257b2c4bc3fd65",
+      "blob": "c63b0546978e445d3e063d220d169856bd16dcce"
     },
     {
-      "path": "assets/Tracker-GX_eZkG6.css",
-      "sha256": "7122b33084fc212d34a3b1f567592b59997f2c7b27e45a27934d97d9e290ff69",
-      "blob": "1ebb519c596533fbb6dfa7cb1667f47ef3f38c2a"
+      "path": "assets/Report-DcT2Wv4y.js",
+      "sha256": "6003f77594cf28bc82ff175a1e8a311a7be90e2f10b7a92185405ef1585f5914",
+      "blob": "7ee60f473af70fe9778c53a536ee7d35a8998a74"
     },
     {
-      "path": "assets/index-BbgZx29R.js",
-      "sha256": "620d3de460ee9f4e1a117a4b424e80cb2d535589813945886c1a9d85a829ddbd",
-      "blob": "9d979458eceba07c645422877f9eba6ccff0b561"
+      "path": "assets/Tracker-CLbI_3kk.css",
+      "sha256": "f9b123db9d724efb3678c8d9fa9234ef2c3a99c6e8cf3cf69aa18cc569aa9f1e",
+      "blob": "68c87068bec2ef120a72814d79ea9586614c5d17"
+    },
+    {
+      "path": "assets/Tracker-DSr--N4n.js",
+      "sha256": "fd5aecacbbde46cd3d148ed8aab016a6d68ae5f78a62b5312e5f297de65ab34d",
+      "blob": "59c57ea11ef913bfe92dd822244cab029dd526aa"
+    },
+    {
+      "path": "assets/broad-BxGJ19sL.js",
+      "sha256": "d2f71031154bbc80de344c120b29a7ca0ec614c89e0418dc5cecc6615e4756e3",
+      "blob": "76d6836b5a05b119caab16d336b9d4d568c2d232"
+    },
+    {
+      "path": "assets/broad-EhaQJ1uG.css",
+      "sha256": "f41f8d784146b2cdaf8930d597af0cf73bbbb388ed8a10935b75d88644fff9ef",
+      "blob": "262a458f960430184b3e5787537b3b0c03498c03"
+    },
+    {
+      "path": "assets/index-Dgg8Eyf8.js",
+      "sha256": "f70e7989e95c70b7cd8af2b8319d5528d3bc6b95740eea0627a688693cf10d1c",
+      "blob": "4821510db2242ca0d3f1d3625a66cf2b6fe22eed"
     },
     {
       "path": "assets/index-k2aHsLkC.css",
@@ -43,8 +63,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "dad66fba8bd7c9c680b606a8856c369aedd48143da2f358b318e7ff60871a369",
-      "blob": "79ad76197f06613bb8ccb6ff34aeaca366c21db3"
+      "sha256": "0a1c4bce90019872ed55497a11f50f7fb7e981edb2850e0373b7718d24011863",
+      "blob": "c6f839e529c64ed6d0eea4dbfaf097858d166675"
     },
     {
       "path": "licenses/LICENSE-d3",
@@ -100,6 +120,11 @@
       "path": "snapshots/AAPL.json",
       "sha256": "897ed57f388494c70dd93cede2f2788cd0c2fd598c9ec718704361f9ecd59790",
       "blob": "6e936fc15124134fcee63191edcae1c0f84d827e"
+    },
+    {
+      "path": "snapshots/broad-daily.json",
+      "sha256": "2e82c08c848b7400a7c24268b3c9f2e856c1d190010c16c84071ab85c04b1420",
+      "blob": "5360c5765704a1ab473d1f65dafb4bfd4b2cd30c"
     },
     {
       "path": "snapshots/etf-daily.json",
